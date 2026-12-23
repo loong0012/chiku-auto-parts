@@ -1,0 +1,15 @@
+驰库汽配 · 汽车配件进销存管理系统
+This educational application is derived from macrozheng/mall-admin-web, Apache License 2.0.
+Upstream source https://github.com/macrozheng/mall-admin-web
+Base revision 81fc17e5a19f452bd854b106a9d59fa1ed5c7eac
+Changes include a new automotive parts catalog, purchasing, stocktaking, sales,
+supplier and customer workflows, dashboard, layout, role-aware navigation,
+local SQLite API, example records, images and tests.
+The upstream Apache License is preserved in LICENSE.
+Brand and model names in the demonstration data do not imply endorsement.
+Vehicle photographs in public/vehicles and dist/vehicles are from Wikimedia Commons.
+Individual authors, file links and licenses are listed in docs/车型照片来源.md.
+
+Cloud edition: Vue frontend, Worker API and D1 storage. See /credits.txt for vehicle image attribution.
+
+GitHub Pages edition: offline browser simulation using IndexedDB with demonstration data only. Vehicle credits are in credits.txt.

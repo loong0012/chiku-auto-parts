@@ -1,0 +1,36 @@
+# 车型实拍图片来源
+
+车型照片来自 Wikimedia Commons，保留原站提供的 JPEG 预览图，未修改图片文件。点击车型名可查看原始文件页、拍摄说明及作者署名，点击许可名称可查看授权条件。照片仅展示车系外观，未必为当前筛选的年款及动力版本。
+
+| 车型与原图 | 摄影者 | 许可 |
+|---|---|---|
+| [大众 迈腾](<https://commons.wikimedia.org/wiki/File:2014_FAW-Volkswagen_Magotan_B8_(front).jpg>) | User 3204 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [丰田 卡罗拉](<https://commons.wikimedia.org/wiki/File:TOYOTA_COROLLA_SEDAN_(E210)_China.jpg>) | Dinkun Chen | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [本田 雅阁](<https://commons.wikimedia.org/wiki/File:Guangqi_Honda_10th_Accord_(CV)_260TURBO_front.jpg>) | Nissangeniss | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [日产 轩逸](<https://commons.wikimedia.org/wiki/File:2019_Dongfeng-Nissan_Sylphy_B18_(front).jpg>) | User 3204 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [奥迪 Q3](<https://commons.wikimedia.org/wiki/File:2019_Audi_Q3_Quattro_S-Line,_front_11.22.19.jpg>) | Kevauto | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [丰田 凯美瑞](<https://commons.wikimedia.org/wiki/File:TOYOTA_CAMRY_(XV70)_China_(158).jpg>) | Dinkun Chen | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [本田 思域](<https://commons.wikimedia.org/wiki/File:HONDA_CIVIC_SEDAN_(FC,FK)_China.jpg>) | Dinkun Chen | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [大众 朗逸](<https://commons.wikimedia.org/wiki/File:2018_SAIC-Volkswagen_Lavida_(front).jpg>) | User 3204 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [奥迪 A4L](<https://commons.wikimedia.org/wiki/File:AUDI_A4L_S-LINE_(B9)_China_(15).jpg>) | Dinkun Chen | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [宝马 3系](<https://commons.wikimedia.org/wiki/File:BMW_320i_M_Sport_(G20)_front.jpg>) | Tokumeigakarinoaoshima | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [大众 帕萨特](<https://commons.wikimedia.org/wiki/File:2019_SAIC-Volkswagen_Passat_(front).jpg>) | User 3204 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [大众 途观 L](<https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_L_001_China_2017-03-30.jpg>) | Navigator84 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [丰田 雷凌](<https://commons.wikimedia.org/wiki/File:Toyota_Levin_E210_Shishi_01_2022-06-19.jpg>) | JamesYoung8167 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [本田 英仕派](<https://commons.wikimedia.org/wiki/File:Honda_Inspire_CV_01_China_2019-04-03.jpg>) | Navigator84 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [宝马 4系](<https://commons.wikimedia.org/wiki/File:BMW_M440i_xDrive_Coup%C3%A9_(G22)_front.jpg>) | Tokumeigakarinoaoshima | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [日产 骐达](<https://commons.wikimedia.org/wiki/File:NISSAN_TIIDA_(C13)_China_(27).jpg>) | Dinkun Chen | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [福特 福克斯](<https://commons.wikimedia.org/wiki/File:Ford_Focus_IV_sedan_01_China_2019-03-25.jpg>) | Navigator84 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [福特 翼虎](<https://commons.wikimedia.org/wiki/File:2017_Ford_Kuga_Titanium_1.5_Front.jpg>) | Vauxford | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [奥迪 A5](<https://commons.wikimedia.org/wiki/File:Audi_A5_Sportback_2.0TFSI_sport_(DBA-F5CVKL)_front.jpg>) | Tokumeigakarinoaoshima | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [别克 君威](<https://commons.wikimedia.org/wiki/File:BUICK_REGAL_GS_China_(2).jpg>) | Dinkun Chen | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [雪佛兰 迈锐宝 XL](<https://commons.wikimedia.org/wiki/File:Chevrolet_Malibu_XL_01_China_2016-04-16.jpg>) | Navigator84 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [大众 宝来](<https://commons.wikimedia.org/wiki/File:2019_FAW-Volkswagen_Bora_(front).jpg>) | User 3204 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [大众 高尔夫](<https://commons.wikimedia.org/wiki/File:Volkswagen_GOLF_VII_TSI_front.JPG>) | Tokumeigakarinoaoshima | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [奥迪 A3](<https://commons.wikimedia.org/wiki/File:Audi_A3_Sedan_(8V)_front.JPG>) | Tokumeigakarinoaoshima | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [大众 速腾](<https://commons.wikimedia.org/wiki/File:2019_FAW-Volkswagen_Sagitar_(front).jpg>) | User 3204 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [大众 凌渡](<https://commons.wikimedia.org/wiki/File:Volkswagen_Lamando_1.8_TSI.jpg>) | Rutger van der Maar | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| [丰田 RAV4 荣放](<https://commons.wikimedia.org/wiki/File:Toyota_RAV4_2019_(XA50)_CUV_Quarter_Front.jpg>) | Alistair Fernandez | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| [丰田 威兰达](<https://commons.wikimedia.org/wiki/File:2021_GAC-Toyota_Wildlander_(front).jpg>) | User 3204 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [大众 途观](<https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_CN_facelift_China_2014-04-30.jpg>) | Navigator84 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [斯柯达 柯迪亚克](<https://commons.wikimedia.org/wiki/File:Skoda_Kodiaq_2.0_TSi_Style_2018_(42408037185).jpg>) | RL GNZLZ from Chile | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
