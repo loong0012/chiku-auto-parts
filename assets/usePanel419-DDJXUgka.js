@@ -1,0 +1,1 @@
+import{r,C as a,D as c}from"./element-CxO2H-A6.js";function u(n){const e=r(),o=r(window.innerWidth<n),t=new ResizeObserver(([s])=>{s&&(o.value=s.contentRect.width<n)});return a(()=>{e.value&&t.observe(e.value)}),c(()=>t.disconnect()),{panel419:e,compact419:o}}export{u};
